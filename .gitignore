@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+vector_db/
+downloads/
+uploads/
+.env
